@@ -1,8 +1,7 @@
 # Wiki West Bay 
 
-## Repository: custom_mod
+## For Repository: custom_mod
 
-## Deployment Stuff
 ### Creating A New LMS Host
 You can create a new instance of the LMS host (initially named _dev2wblms_) by spinning it up from a snapshot image of the working host. 
 
