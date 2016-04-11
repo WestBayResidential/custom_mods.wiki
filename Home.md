@@ -1,6 +1,12 @@
-# Wiki West Bay 
+# Repository: custom_mod
 
-## For Repository: custom_mod
+## Purpose
+Given the customized components that are maintained in this repository, I think that this is also a convenient place to locate notes regarding various system administration tasks that are related to the LMS' operation on the Digital Ocean platform. Please be aware that it may take some time before this wiki is comprehensive and complete, but it gives us a single, accessible, organized location to bring together information useful in the continuing operation of the West Bay LMS.
+
+## Operations Stuff 
+
+### Automatic Droplet Backups
+The host droplet *dev2wblms* has been configured to have a snapshot automatically taken every 7 days, and the last 4 backups are retained in a round-robin, giving us a restore point of up to 4 weeks. The automatic backup images can be used to create a new droplet instance as a clone of the backed-up host image through the Digital Ocean user interface.
 
 ### Creating An LMS Host Snapshot
 You can create a new instance of the LMS host (initially named _dev2wblms_) by spinning it up from a snapshot image of the working host. This is a pretty fast way of restoring the LMS following some disaster, but it requires that you make a snapshot of the working LMS instance after any kind of substantive changes to the platform so that you're able to restore all of its functionality.
