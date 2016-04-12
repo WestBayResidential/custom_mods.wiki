@@ -9,9 +9,13 @@ Given the customized components that are maintained in this repository, I think 
 Digital Ocean is the cloud services provider that we use to host several platforms dedicated to supporting West Bay's applications. All of the platforms are created under the Augury Network Advisors account, and the monthly subscription costs are invoiced as pass-through charges with no uplift attached.
 
 There are four platforms in use, with slight variations in their configurations.
+
 | Hostname | Purpose | RAM | Disk | Region |
 | --- | --- | --- | --- | --- |
-| dev2wblms | Production instance of West Bay LMS | 2 GB | 40 GB | NYC2 |
+| dev2wblms | Production instance of West Bay LMS | 2 GB | 40 GB | NYC3 |
+| devwblms | Mirror to production LMS; development/testing | 1 GB | 30 GB | NYC2 |
+| devtmri | West Bay website on Wordpress | 512 MB | 20 GB | NYC2 |
+| wbrswordpress-2 | clone of WB on WP site | 512 MB | 20 GB | NYC2 |
 
 
 ### Automatic Droplet Backups
