@@ -6,9 +6,11 @@ Given the customized components that are maintained in this repository, I think 
 ## Operations Stuff 
 
 ### Digital Ocean Overview
-Digital Ocean is the cloud services provider that we use to host several platforms dedicated to supporting West Bay's applications. All of the platforms are created under the Augury Network Advisors account, and the monthly subscription costs are invoiced as pass-through charges with no uplift attached.
+Digital Ocean (D/O) is the cloud services provider that we use to host several platforms dedicated to supporting some of West Bay's cloud-based applications. In D/O, an instance of a virtual platform is referred to as a **droplet**.
 
-There are four platforms in use, with slight variations in their configurations.
+All of the D/O platforms are created under the Augury Network Advisors account, and the monthly subscription costs are invoiced as pass-through charges with no uplift attached.
+
+There are four droplets in use, with slight variations in their configurations.
 
 | Hostname | Purpose | RAM | Disk | Region |
 | --- | --- | --- | --- | --- |
@@ -17,12 +19,17 @@ There are four platforms in use, with slight variations in their configurations.
 | devtmri | West Bay website on Wordpress | 512 MB | 20 GB | NYC2 |
 | wbrswordpress-2 | clone of WB on WP site | 512 MB | 20 GB | NYC2 |
 
+### Backup Strategy - Droplet Snapshots
 
-### Automatic Droplet Backups
-The host droplet *dev2wblms* has been configured to have a snapshot automatically taken every 7 days, and the last 4 backups are retained in a round-robin, giving us a restore point of up to 4 weeks. The automatic backup images can be used to create a new droplet instance as a clone of the backed-up host image through the Digital Ocean user interface.
+We can create a new, but identical, instance of the LMS host (**dev2wblms**) by spinning it up from a snapshot image that's made from an existing working host. This gives us a pretty efficient way of restoring the LMS to operation, if we encounter a problem that prevents the production LMS site from working.
 
-### Creating An LMS Host Snapshot
-You can create a new instance of the LMS host (initially named _dev2wblms_) by spinning it up from a snapshot image of the working host. This is a pretty fast way of restoring the LMS following some disaster, but it requires that you make a snapshot of the working LMS instance after any kind of substantive changes to the platform so that you're able to restore all of its functionality.
+### Automatic LMS Host Snapshots
+
+The host droplet **dev2wblms** has been configured to have a snapshot automatically taken every 7 days. Furthermore, the last 4 backups are retained in a round-robin queue, giving us a restore point of up to 4 weeks. The automatic backup images can be used to create a new droplet instance as a clone of the backed-up host image through the Digital Ocean user interface.
+
+### Manually Creating An LMS Host Snapshot
+
+For a _restored_ instance of the LMS to be an accurate re-creation of the orginal site with all of its functionality, we will need to make a snapshot of the working LMS instance after any kind of substantive change is made to the host's software or configuration.
 
 To make a snapshot image of the LMS host:
 * ensure that there are no users on the LMS system (they'll be interrupted)
