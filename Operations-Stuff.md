@@ -36,3 +36,5 @@ To make a snapshot image of the LMS host:
 The entire West Bay LMS installation in the cloud is completely contained on a single droplet. Consequently, a snapshot is a complete clone of the system _at the time the snapshot is made_, including the state of the database at that moment. 
 
 We'll need to remember, then, that if we restore the LMS to operation from a snapshot image, although the functionality will be completely restored, the data in the database may not be as up-to-date. To restore the database as well, in a restored LMS instance, we'll need to separately apply a database update from a backup copy.
+
+As of now, automatic backups of the WBLMS cloud instance have not been implemented. 
