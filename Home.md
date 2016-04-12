@@ -36,7 +36,7 @@ To make a snapshot image of the LMS host:
 * make an ssh connection to the host and halt the system with the command `sudo shutdown -h now`
 * after the platform's shut down, use the Digital Ocean user interface to generate the snapshot (after signing into DO, go to `Images >> Snapshots` and supply the droplet (i.e. platform) name, along with a name for the resulting snapshot file. Note that the creation process may take 1-2 hrs, and can't be interrupted once launched. To differentiate the snapshot images, I've been naming the files using the form:
 
-     snap_hostname_yyyymmdd_hhss
+    snap_hostname_yyyymmdd_hhss
 
 ### Updating the LMS Database
 
