@@ -1,4 +1,4 @@
-``# Repository: custom_mod
+# Repository: custom_mod
 
 ## Purpose
 Given the customized components that are maintained in this repository, I think that this is also a convenient place to locate notes regarding various system administration tasks that are related to the LMS' operation on the Digital Ocean platform. Please be aware that it may take some time before this wiki is comprehensive and complete, but it gives us a single, accessible, organized location to bring together information useful in the continuing operation of the West Bay LMS.
