@@ -1,6 +1,6 @@
 ## Overview
 
-When West Bay migrated to Google's Office platform, as well as its email system, we examined the possibility of using an employee's Google credentials as the authentication credentials for accessing the WBLMS. From that requirement, we identified and procured this plugin which utilizes the open standard OAuth2 protocol for sharing authentication services between/among various platforms.
+When West Bay migrated to Google's Office Apps platform, as well as moving its email system to Gmail, we examined the possibility of using an employee's Google credentials as the authentication credentials for accessing the WBLMS. From that requirement, we identified and procured this plugin which utilizes the open standard OAuth2 protocol for sharing authentication services between/among various platforms.
 
 ## Limitations On Use In WBLMS
 
