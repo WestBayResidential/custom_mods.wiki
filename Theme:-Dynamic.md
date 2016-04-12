@@ -1,0 +1,3 @@
+## Overview
+
+After surveying a number of available candidate themes for the cloud-based instance of WBLMS, the commercially available theme Dynamic, from Envato's Theme Forest, was selected and procured. The theme's components were installed on both the _devwblms_ and _dev2wblms_ hosts, giving the LMS a fresh new look and feel, while maintaining most the familiar elements in the user interface and maintaining the workflow and interactivity to which most of West Bay's employees are accustomed. 
