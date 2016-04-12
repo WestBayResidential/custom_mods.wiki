@@ -5,6 +5,15 @@ Given the customized components that are maintained in this repository, I think 
 
 ## Operations Stuff 
 
+### Digital Ocean Overview
+Digital Ocean is the cloud services provider that we use to host several platforms dedicated to supporting West Bay's applications. All of the platforms are created under the Augury Network Advisors account, and the monthly subscription costs are invoiced as pass-through charges with no uplift attached.
+
+There are four platforms in use, with slight variations in their configurations.
+| Hostname | Purpose | RAM | Disk | Region |
+| --- | --- | --- | --- | --- |
+| dev2wblms | Production instance of West Bay LMS | 2 GB | 40 GB | NYC2 |
+
+
 ### Automatic Droplet Backups
 The host droplet *dev2wblms* has been configured to have a snapshot automatically taken every 7 days, and the last 4 backups are retained in a round-robin, giving us a restore point of up to 4 weeks. The automatic backup images can be used to create a new droplet instance as a clone of the backed-up host image through the Digital Ocean user interface.
 
