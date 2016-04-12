@@ -5,7 +5,12 @@ The plugin `certificate` is a certified Moodle Contributor Plugin, and is source
 
 ## Customizations
 
-The **Certificate** plugin itself is configured to be drop-in ready, simply by installing the plugin's directory structure under the subdirectory at `/var/www/moodle/mod/`. However, we should note that there are several additional files in the installation that are unique to its use in the WBLMS.
+The **Certificate** plugin itself is configured to be drop-in ready, simply by installing the plugin's directory structure under the subdirectory at `<moodleroot>/mod/`.
+'''
+<moodleroot> is equivalent to the directory /var/www/moodle/ on the dev2wblms host
+''' 
+
+However, we should note that there are several additional files in the installation that are unique to its use in the WBLMS.
 
 * File: West Bay seal
   * Image of the official West Bay seal
