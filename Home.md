@@ -8,7 +8,7 @@ Given the customized components that are maintained in this repository, I think 
 ### Digital Ocean Overview
 Digital Ocean (D/O) is the cloud services provider that we use to host several platforms dedicated to supporting some of West Bay's cloud-based applications. In D/O, an instance of a virtual platform is referred to as a **droplet**.
 
-All of the D/O platforms are created under the Augury Network Advisors account, and the monthly subscription costs are invoiced as pass-through charges with no uplift attached.
+All of the D/O droplets are created under the Augury Network Advisors account, and the monthly subscription costs are invoiced as pass-through charges with no uplift attached.
 
 There are four droplets in use, with slight variations in their configurations.
 
