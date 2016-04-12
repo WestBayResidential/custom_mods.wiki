@@ -8,7 +8,9 @@ Fortunately, the plugin was re-written to be compatible with Moodle v2.5 and is 
 
 ## Implementation
 
-The collection of SQL scripts that were developed for use in the legacy WBLMS must be migrated into the cloud instance. We still need to determine the most expedient method for migrating those scripts, but re-keying the SQL sources into the new module is always a possibility.
+As a _report plugin_, installation of the **customsql** module differs from the other, so-called "mod" plugins in that it's located under the `/var/www/moodle/admin/report/` directory. Complete installation instructions (and several alternative approaches) can be found in the [Moodle system documentation](https://docs.moodle.org/30/en/Installing_plugins).
+
+The collection of unique SQL scripts that were developed specifically for use in the legacy WBLMS must be migrated into the cloud instance. We still need to determine the most expedient method for migrating those scripts, but re-keying the SQL sources into the new module is always a possibility.
 
 ## Support
 
