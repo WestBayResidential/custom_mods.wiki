@@ -22,7 +22,7 @@ The host droplet **dev2wblms** has been configured to have a snapshot automatica
 
 ### Manually Creating An LMS Host Snapshot
 
-For a _restored_ instance of the LMS to be an accurate re-creation of the orginal site with all of its functionality, we will need to make a snapshot of the working LMS instance after any kind of substantive change is made to the host's software or configuration.
+To ensure that a _restored_ instance of the LMS is an accurate replicate of the original site -- with all of its functionality -- we must make a snapshot of the working LMS instance after any kind of substantive change is made to the LMS host's software or configuration.
 
 To make a snapshot image of the LMS host:
 * ensure that there are no users on the LMS system (they'll be interrupted)
@@ -33,7 +33,9 @@ To make a snapshot image of the LMS host:
 
 ### LMS Database Backups
 
-The entire West Bay LMS installation in the cloud is completely contained on a single droplet. Consequently, a snapshot is a complete clone of the system _at the time the snapshot is made_, including the state of the database at that moment. 
+It is important to understand that the entire West Bay LMS installation in the cloud is completely contained on a single droplet. Consequently, whenever a snapshot is made, it is a complete clone of the system _at the time the snapshot is made_, and that includes the state of the database _at that moment_.
+
+If there's any subsequent activity in the LMS *after* the snapshot is made, it will result in changes to the LMS' database that will *not be captured* in the snapshot's image, or at least until the _next_ snapshot image is created. 
 
 We'll need to remember, then, that if we restore the LMS to operation from a snapshot image, although the functionality will be completely restored, the data in the database may not be as up-to-date. To restore the database as well, in a restored LMS instance, we'll need to separately apply a database update from a backup copy.
 
