@@ -3,7 +3,7 @@ Digital Ocean (D/O) is the cloud services provider that we use to host several p
 
 All of the D/O droplets are created under the Augury Network Advisors account, and the monthly subscription costs are invoiced as pass-through charges with no uplift attached.
 
-There are four droplets in use, with slight variations in their configurations.
+As of this writing (2016-04-14) there are four droplets in use, with slight variations in their configurations.
 
 | Hostname | Purpose | RAM | Disk | Region |
 | --- | --- | --- | --- | --- |
