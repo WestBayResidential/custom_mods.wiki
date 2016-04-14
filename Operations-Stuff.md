@@ -39,4 +39,12 @@ If there's any subsequent activity in the LMS *after* the snapshot is made, it w
 
 We'll need to remember, then, that if we restore the LMS to operation from a snapshot image, although the functionality will be completely restored, the data in the database may not be as up-to-date. To restore the database as well, in a restored LMS instance, we'll need to separately apply a database update from a backup copy.
 
-As of now, automatic backups of the WBLMS cloud instance have not been implemented. 
+### Automatic Backups of LMS Databases
+
+The utility `automysqlbackup` is installed on **dev2wblms** and is run as a cron job nightly, at 11:00PM.
+
+The utility makes incremental backups of _all_ of the schema that are included in the **mysql** database installed there, including:
+* information_schema
+* moodle
+* performance_schema
+* test
