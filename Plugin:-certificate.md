@@ -20,3 +20,6 @@ However, we should note that there are several additional files in the installat
   * Image of WBRS Executive Director's personal signature
   * Located at `<moodleroot>/mod/certificate/pix/signatures/GMQuinn_title.png`
   * Several other past signature files will be found in the same directory
+
+### Other Development Notes
+01-Dec-2017: Noting that this feature was added through a feature branch 'feat_downloadcert' and deployed to the production instance with that branch enabled. Today I merged the feature branch into the 'integration' branch (which is set as the default branch, rather than 'master' branch) and plan to re-deploy this repository to a production instance of the LMS that operates exclusively from the default 'integration' branch. This should allow for easier implementation of automatic deployments.
